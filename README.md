@@ -6,9 +6,9 @@
 
   SEO · GEO · SMO · hardware · software · firmware · backend · frontend · APIs
 
-  **[Polaris Passage](https://polarispassage.com)** — school arrival and dismissal management. Real-time tracking, parent notifications, secure records.
-
   **[Horizon Singularity](https://horizonsingularity.com)** — trading analytics for stocks and crypto. Go-based Discord bot and Web. Three subscription tiers.
+
+  **[Polaris Passage](https://polarispassage.com)** — school arrival and dismissal management. Real-time tracking, parent notifications, secure records.
 
   Through Interrupt L.L.C.: end-to-end product engineering, technical SEO, generative engine optimization, and team leadership.
 
