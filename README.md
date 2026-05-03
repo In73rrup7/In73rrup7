@@ -1,16 +1,19 @@
-## Hi there 👋
+  # Scott Dreyer
 
-<!--
-**In73rrup7/In73rrup7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  I make things real.
 
-Here are some ideas to get you started:
+  Founder, [Interrupt L.L.C.](https://interrupt.llc). Full-stack engineer & technical lead.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  SEO · GEO · SMO · hardware · software · firmware · backend · frontend · APIs
+
+  **[Polaris Passage](https://polarispassage.com)** — school arrival and dismissal management. Real-time tracking, parent notifications, secure records.
+
+  **[Horizon Singularity](https://horizonsingularity.com)** — trading analytics for stocks and crypto. Go-based Discord bot and Web. Three subscription tiers.
+
+  Through Interrupt L.L.C.: end-to-end product engineering, technical SEO, generative engine optimization, and team leadership.
+
+  I work with operators who already know they're going to win. The outcome is decided — I align the engineering with it so it ships faster.
+
+  → **uplink@interrupt.llc**
+
+  Wellington, FL · clients globally · [interrupt.llc](https://interrupt.llc) · [LinkedIn](https://www.linkedin.com/in/scott--dreyer/)
